@@ -1,5 +1,7 @@
 public interface Achetable {
 
-    float getPrix();
+    // Méthodes communes aux produits et aux menus
+    String getNom();
 
+    float getPrix();
 }
